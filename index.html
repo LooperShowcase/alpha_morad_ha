@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apex Garage — Cars</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar" aria-label="Main navigation">
+            <a href="index.html" class="brand">APEX<span>GARAGE</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="cars.html" class="active">Cars</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+        </nav>
+
+        <div id="hero-banner" class="hero">
+            <span class="badge">PERFORMANCE &amp; ENGINEERING</span>
+            <h1 id="page-title">Cars</h1>
+            <p class="hero-lead">The world of cars bridges practical transportation, cutting-edge engineering, and global pop culture. Whether you are looking into buying a new commuter vehicle, diving into automotive history, or looking for the beloved Pixar animation, the term covers a massive ecosystem.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="spotlight" aria-labelledby="spotlight-heading">
+            <h2 id="spotlight-heading">Featured Ride</h2>
+            <div class="spotlight-card">
+                <img src="https://getmancar.com/assets/uploads/image/821a371b159111080add883caa29392a.webp" alt="Featured performance car">
+                <div class="spotlight-info">
+                    <h3>Next-Gen Precision</h3>
+                    <p>From twin-turbo V8 grand tourers and track-bred coupes to instant-torque electric flagships, modern machines push aerodynamics and powertrain tech further every year.</p>
+                    <a href="#lineup" class="btn-neon">Explore Lineup</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="lineup" class="lineup" aria-labelledby="lineup-heading">
+            <h2 id="lineup-heading">Categories &amp; Icons</h2>
+            <div class="car-grid">
+                <article class="car-card">
+                    <span class="tag">Grand Tourer</span>
+                    <h3>Mercedes-AMG GT 63</h3>
+                    <p>Handcrafted V8 aggression paired with luxury cabin tech and razor-sharp handling.</p>
+                </article>
+                <article class="car-card">
+                    <span class="tag">Sport Coupe</span>
+                    <h3>BMW M4 Competition</h3>
+                    <p>Balanced chassis dynamics, aggressive kidney grille styling, and high-revving power.</p>
+                </article>
+                <article class="car-card">
+                    <span class="tag">Electric</span>
+                    <h3>Tesla Cybertruck</h3>
+                    <p>Angular stainless-steel exoskeleton, steer-by-wire agility, and futuristic utility.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer id="about" class="site-footer">
+        <div class="footer-content" id="contact">
+            <p><strong>Apex Garage</strong> — Built with HTML &amp; CSS.</p>
+            <p>Contact: <a href="mailto:hello@example.com">hello@example.com</a></p>
+        </div>
+    </footer>
+</body>
+</html>
